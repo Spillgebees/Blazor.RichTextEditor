@@ -16,4 +16,4 @@ jobs:
       contents: read
       actions: read
       security-events: write
-    uses: Spillgebees/admin/.github/workflows/zizmor.yml@7b1eb7ceffb5fc0c506a67aa3da744af478824ca # main
+    uses: Spillgebees/admin/.github/workflows/zizmor.yml@e5e9d574b66e7d95519a70c8272b952c7030bd7e # main
